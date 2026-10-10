@@ -4,7 +4,7 @@
 ## Websites
 
 🌐 Portfolio:
-https://naufalzaki.vercel.app
+https://naufalzaki.tech
 
 
 Muhammad Naufal Zaki is an Information Systems undergraduate at Universitas Airlangga and BSI Scholarship awardee, exploring the intersection of technology, business, and organizational transformation.
